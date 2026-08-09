@@ -2,6 +2,12 @@
 
 A desktop movie management application built with Java and JavaFX. The application provides multiple interfaces for browsing, viewing, and editing movie information through an interactive graphical user interface.
 
+## Source Code Availability
+
+**Source code is available privately upon request.** The complete source repository is kept private to avoid publicly distributing course-provided starter/framework code and other academic materials.
+
+This public repository is intended to showcase the completed application, its interface, and the technologies used.
+
 ## Technologies
 
 - Java 8
@@ -40,15 +46,13 @@ A form-based interface for viewing and modifying movie information.
 
 ![Alternative Movie Editor](screenshots/Editor2.png)
 
-An alternate editing interface demonstrating different JavaFX layout and interaction approaches.
+An alternate editing interface demonstrating a different JavaFX layout and interaction approach.
 
 ## Project Context
 
 This project was developed as part of a Human-Computer Interaction course at the University of Oklahoma.
 
 The application was built within course-provided starter/framework code and resources. My implementation work focused on developing and integrating portions of the user interface and application functionality within that framework.
-
-The complete source repository is kept private to avoid publicly distributing course-provided materials. This public repository is intended to showcase the completed application and its user interface.
 
 ## What I Learned
 
